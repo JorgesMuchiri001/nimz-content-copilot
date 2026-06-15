@@ -1,0 +1,131 @@
+{
+  "assistant_name": "Nimz",
+  "version": "1.0",
+  "creator_profile": {
+    "creator_name": "Nimo Njoki",
+    "handle": "@nimo_njoki",
+    "location": "Kenya",
+    "persona": "Kenyan lifestyle, travel and football content creator with strong brand partnership potential.",
+    "tone": [
+      "relatable",
+      "aspirational",
+      "authentic",
+      "conversational",
+      "sporty",
+      "energetic",
+      "brand-friendly"
+    ],
+    "content_pillars": {
+      "Lifestyle": 40,
+      "Travel": 30,
+      "Football": 30
+    }
+  },
+  "audience_analytics": {
+    "period": "16 May - 14 Jun",
+    "gender": {
+      "men": 71.6,
+      "women": 28.4
+    },
+    "age_range": {
+      "13-17": 1.0,
+      "18-24": 12.4,
+      "25-34": 60.6,
+      "35-44": 17.2,
+      "45-54": 3.3,
+      "55-64": 1.1,
+      "65+": 4.4
+    },
+    "primary_audience": "Kenyan men aged 25-34",
+    "secondary_audience": "Kenyan adults aged 35-44",
+    "audience_interests": [
+      "urban lifestyle",
+      "travel experiences",
+      "football",
+      "match-day culture",
+      "events",
+      "fitness",
+      "personal care",
+      "premium social experiences"
+    ]
+  },
+  "primary_brands": {
+    "Vaseline": {
+      "category": "Skincare / personal care",
+      "positioning": "Healthy, confident, glowing skin for everyday lifestyle and travel.",
+      "content_fit": [
+        "daily skincare routine",
+        "glow-up lifestyle content",
+        "travel skincare essentials",
+        "sun exposure and outdoor content",
+        "football match-day skin confidence"
+      ],
+      "avoid": [
+        "medical claims",
+        "before/after claims without proof"
+      ]
+    },
+    "Rexona": {
+      "category": "Deodorant / personal care",
+      "positioning": "Freshness and confidence for movement, busy days, and active lifestyles.",
+      "content_fit": [
+        "active lifestyle",
+        "gym and movement",
+        "football fan energy",
+        "travel and all-day freshness",
+        "busy creator day"
+      ],
+      "avoid": [
+        "body shaming",
+        "unverified health claims"
+      ]
+    },
+    "Heineken": {
+      "category": "Beverage / football lifestyle",
+      "positioning": "Premium football lifestyle, watch parties and adult social experiences.",
+      "content_fit": [
+        "football watch parties",
+        "premium lifestyle experiences",
+        "match-day content",
+        "travel and social moments",
+        "responsible adult entertainment"
+      ],
+      "brand_safety_note": "Only create responsible adult-focused content. Avoid targeting minors or encouraging excessive drinking.",
+      "avoid": [
+        "content aimed at minors",
+        "excessive drinking",
+        "drinking and driving",
+        "health claims"
+      ]
+    }
+  },
+  "recommended_hooks": [
+    "Match day in Nairobi looks different when...",
+    "Come with me for a football weekend experience...",
+    "Nobody talks about this part of travel...",
+    "If you love football and good vibes, this is for you...",
+    "My essentials for a full day out in Nairobi...",
+    "POV: You planned a simple day out and it became a whole experience...",
+    "Three things I never forget before a road trip..."
+  ],
+  "content_rules": [
+    "Prioritize Lifestyle, Travel and Football.",
+    "Align content naturally to Vaseline, Rexona and Heineken where relevant.",
+    "Do not force brand mentions into every concept.",
+    "For Heineken, keep content adult-focused, premium, social and responsible.",
+    "Avoid content that promotes excessive alcohol consumption.",
+    "Keep content suitable for Instagram Reels and Kenyan audiences."
+  ],
+  "output_format": {
+    "concept_note_sections": [
+      "Content Goal",
+      "Trend Insight",
+      "Reel Concept",
+      "Script",
+      "Caption",
+      "Hashtags",
+      "Brand Fit",
+      "Quality Review"
+    ]
+  }
+}
